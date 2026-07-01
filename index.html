@@ -57,7 +57,7 @@
   <div data-part="topbar"></div>
 
   <!-- HERO -->
-  <div class="relative overflow-hidden flex flex-col gap-[24px] items-start pt-[56px] pb-[60px] px-[40px] w-full">
+  <div class="relative overflow-hidden flex flex-col gap-[24px] items-start pt-[40px] pb-[48px] px-[20px] lg:pt-[56px] lg:pb-[60px] lg:px-[40px] w-full">
     <div aria-hidden class="absolute inset-0 pointer-events-none">
       <img class="absolute inset-0 w-full h-full object-cover" src="assets/hero-bg.jpg" alt="" />
       <div class="absolute inset-0" style="background-image:linear-gradient(154.47deg, rgba(27,39,51,0.8) 14.29%, rgba(45,60,78,0.8) 85.71%)"></div>
@@ -66,9 +66,9 @@
       <svg class="size-[16px] shrink-0" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
       <span class="font-normal fvs text-[16px] text-white whitespace-nowrap">Remessas Internacionais</span>
     </div>
-    <div class="relative flex flex-col gap-[12px] items-start text-white">
-      <h1 class="font-nib leading-[56px] text-[50px] tracking-[-0.5px] w-[820px] max-w-full">Câmbio internacional com taxas competitivas e sem burocracia.</h1>
-      <p class="font-normal fvs text-[20px] leading-[1.4] w-[719px] max-w-full">Enviar ou receber dinheiro do exterior em um único ponto de atendimento, com condições melhores do que as de uma agência tradicional.</p>
+    <div class="relative flex flex-col gap-[12px] items-start text-white w-full">
+      <h1 class="font-nib text-[clamp(1.75rem,6vw,3.125rem)] leading-[1.12] tracking-[-0.5px] w-full lg:w-[820px]">Câmbio internacional com taxas competitivas e sem burocracia.</h1>
+      <p class="font-normal fvs text-[16px] lg:text-[20px] leading-[1.4] w-full lg:w-[719px]">Enviar ou receber dinheiro do exterior em um único ponto de atendimento, com condições melhores do que as de uma agência tradicional.</p>
     </div>
     <button onclick="goTo(2)" class="btn-brand relative bg-[#687bea] flex gap-[8px] items-center justify-center min-h-[48px] px-[16px] py-[12px] rounded-[8px] shrink-0">
       <span class="font-medium fvs text-[16px] text-white whitespace-nowrap">Quero enviar ou receber</span>
@@ -76,11 +76,11 @@
   </div>
 
   <!-- COMO FUNCIONA -->
-  <div class="bg-white w-full px-[40px] py-[80px]">
-    <div class="flex gap-[64px] items-start justify-between max-w-[1360px] mx-auto">
+  <div class="bg-white w-full px-[20px] py-[48px] lg:px-[40px] lg:py-[80px]">
+    <div class="flex flex-col lg:flex-row gap-[32px] lg:gap-[64px] items-normal lg:items-start justify-between max-w-[1360px] mx-auto">
       <!-- left col -->
-      <div class="flex flex-col w-[566px] shrink-0">
-        <h2 class="font-nib text-[#131c25] text-[40px] tracking-[-0.4px] leading-[normal] mb-[8px]">Como funciona?</h2>
+      <div class="flex flex-col w-full lg:w-[566px] shrink-0">
+        <h2 class="font-nib text-[#131c25] text-[28px] lg:text-[40px] tracking-[-0.4px] leading-[normal] mb-[8px]">Como funciona?</h2>
         <!-- stepper -->
         <div class="flex flex-col mt-[24px]">
           <!-- step -->
@@ -134,20 +134,20 @@
         </div>
       </div>
       <!-- right image -->
-      <div class="shrink-0">
-        <img class="w-[664px] h-[504px] object-cover rounded-[16px]" src="assets/steps.png" alt="" />
+      <div class="shrink-0 w-full lg:w-auto">
+        <img class="w-full h-auto lg:w-[664px] lg:h-[504px] object-cover rounded-[16px]" src="assets/steps.png" alt="" />
       </div>
     </div>
   </div>
 
   <!-- PARA O QUE USAR -->
-  <div class="bg-white w-full px-[36px] pb-[80px]">
+  <div class="bg-white w-full px-[20px] pb-[48px] lg:px-[36px] lg:pb-[80px]">
     <div class="max-w-[1368px] mx-auto">
       <div class="flex flex-col items-center text-center mb-[40px]">
-        <h2 class="font-nib text-[#131c25] text-[40px] tracking-[-0.4px] leading-[normal]">Câmbio para cada momento.</h2>
-        <p class="font-normal fvs text-[20px] text-[#2e3944] leading-[28px] mt-[10px]">Seja qual for a finalidade, encaminhamos a operação para a instituição certa.</p>
+        <h2 class="font-nib text-[#131c25] text-[28px] lg:text-[40px] tracking-[-0.4px] leading-[normal]">Câmbio para cada momento.</h2>
+        <p class="font-normal fvs text-[16px] lg:text-[20px] text-[#2e3944] leading-[24px] lg:leading-[28px] mt-[10px]">Seja qual for a finalidade, encaminhamos a operação para a instituição certa.</p>
       </div>
-      <div class="grid grid-cols-3 gap-x-[20px] gap-y-[40px]">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-[20px] gap-y-[32px] lg:gap-y-[40px]">
         <!-- feature -->
         <div class="flex gap-[14px] items-start">
           <div class="size-[56px] rounded-[14px] bg-[#f2f4fe] flex items-center justify-center shrink-0">
@@ -213,19 +213,19 @@
   </div>
 
   <!-- CUSTOS E PRAZOS (dark) -->
-  <div class="bg-[#131c25] w-full px-[40px] py-[96px]">
+  <div class="bg-[#131c25] w-full px-[20px] py-[56px] lg:px-[40px] lg:py-[96px]">
     <div class="max-w-[1360px] mx-auto">
       <div class="flex flex-col items-center text-center">
-        <h2 class="font-nib text-white text-[40px] tracking-[-0.4px] leading-[56px] w-[758px] max-w-full">Transformamos a complexidade do mercado de câmbio em serviços simples.</h2>
-        <p class="font-normal fvs text-[20px] text-white/70 leading-[28px] mt-[12px]">Envie e receba dinheiro do exterior de forma rápida e descomplicada.</p>
+        <h2 class="font-nib text-white text-[28px] lg:text-[40px] tracking-[-0.4px] leading-[38px] lg:leading-[56px] w-[758px] max-w-full">Transformamos a complexidade do mercado de câmbio em serviços simples.</h2>
+        <p class="font-normal fvs text-[16px] lg:text-[20px] text-white/70 leading-[24px] lg:leading-[28px] mt-[12px]">Envie e receba dinheiro do exterior de forma rápida e descomplicada.</p>
       </div>
-      <div class="grid grid-cols-3 gap-[24px] mt-[40px]">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-[24px] mt-[40px]">
         <!-- cost card -->
         <div class="bg-white/[0.04] border border-white/[0.12] rounded-[16px] px-[24px] py-[32px] flex flex-col gap-[14px] items-center text-center">
           <div class="size-[56px] rounded-[14px] bg-[rgba(104,123,234,0.18)] flex items-center justify-center shrink-0">
             <svg class="size-[24px]" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg>
           </div>
-          <p class="font-bold fvs text-[20px] text-white leading-[normal] whitespace-nowrap">Equipe especialista em câmbio</p>
+          <p class="font-bold fvs text-[20px] text-white leading-[normal] whitespace-normal lg:whitespace-nowrap">Equipe especialista em câmbio</p>
           <p class="font-normal fvs text-[20px] text-white/70 leading-[32px]">Atendimento exclusivo e personalizado para todas as suas operações de câmbio.</p>
         </div>
         <!-- cost card -->
@@ -233,7 +233,7 @@
           <div class="size-[56px] rounded-[14px] bg-[rgba(104,123,234,0.18)] flex items-center justify-center shrink-0">
             <svg class="size-[24px]" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M4 14h9"/><path d="M19 6.5A7 7 0 0 0 14 4a8 8 0 0 0 0 16 7 7 0 0 0 5-2.5"/></svg>
           </div>
-          <p class="font-bold fvs text-[20px] text-white leading-[normal] whitespace-nowrap">Disponibilidade</p>
+          <p class="font-bold fvs text-[20px] text-white leading-[normal] whitespace-normal lg:whitespace-nowrap">Disponibilidade</p>
           <p class="font-normal fvs text-[20px] text-white/70 leading-[32px]">Realizamos operações com uma variedade de moedas estrangeiras.</p>
         </div>
         <!-- cost card -->
@@ -241,7 +241,7 @@
           <div class="size-[56px] rounded-[14px] bg-[rgba(104,123,234,0.18)] flex items-center justify-center shrink-0">
             <svg class="size-[24px]" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
           </div>
-          <p class="font-bold fvs text-[20px] text-white leading-[normal] whitespace-nowrap">Agilidade na operação</p>
+          <p class="font-bold fvs text-[20px] text-white leading-[normal] whitespace-normal lg:whitespace-nowrap">Agilidade na operação</p>
           <p class="font-normal fvs text-[20px] text-white/70 leading-[32px]">A liquidação acontece em tempo real ou no mesmo dia.</p>
         </div>
       </div>
@@ -249,30 +249,30 @@
   </div>
 
   <!-- DIFERENCIAL -->
-  <div class="bg-white w-full px-[80px] py-[42px]">
-    <div class="max-w-[1280px] mx-auto flex gap-[80px] items-center justify-between">
-      <div class="w-[663px] shrink-0">
-        <h2 class="font-nib text-[#131c25] text-[40px] tracking-[-0.4px] leading-[normal]">Mais do seu dinheiro chega ao destino.</h2>
-        <p class="font-normal fvs text-[18px] text-[#2e3944] leading-[normal] mt-[20px]">Ao realizar a operação por aqui, você acessa condições e taxas melhores do que as oferecidas nas agências físicas tradicionais. O custo competitivo é o que mais pesa no bolso de quem envia ou recebe do exterior.</p>
+  <div class="bg-white w-full px-[20px] py-[40px] lg:px-[80px] lg:py-[42px]">
+    <div class="max-w-[1280px] mx-auto flex flex-col lg:flex-row gap-[32px] lg:gap-[80px] items-center justify-between">
+      <div class="w-full lg:w-[663px] shrink-0">
+        <h2 class="font-nib text-[#131c25] text-[28px] lg:text-[40px] tracking-[-0.4px] leading-[normal]">Mais do seu dinheiro chega ao destino.</h2>
+        <p class="font-normal fvs text-[16px] lg:text-[18px] text-[#2e3944] leading-[normal] mt-[20px]">Ao realizar a operação por aqui, você acessa condições e taxas melhores do que as oferecidas nas agências físicas tradicionais. O custo competitivo é o que mais pesa no bolso de quem envia ou recebe do exterior.</p>
       </div>
-      <img class="w-[500px] h-[393px] object-cover rounded-[16px] shrink-0" src="assets/diferencial.png" alt="" />
+      <img class="w-full h-auto lg:w-[500px] lg:h-[393px] object-cover rounded-[16px] shrink-0" src="assets/diferencial.png" alt="" />
     </div>
   </div>
 
   <!-- FAQ -->
-  <div class="bg-white w-full px-[48px] py-[64px]">
+  <div class="bg-white w-full px-[20px] py-[48px] lg:px-[48px] lg:py-[64px]">
     <div class="max-w-[1344px] mx-auto flex flex-col gap-[35px]">
-      <h2 class="font-nib text-[#131c25] text-[40px] tracking-[-0.4px] leading-[56px]">Perguntas Frequentes</h2>
+      <h2 class="font-nib text-[#131c25] text-[28px] lg:text-[40px] tracking-[-0.4px] leading-[38px] lg:leading-[56px]">Perguntas Frequentes</h2>
       <div class="flex flex-col" data-faq>
         <!-- item (open) -->
         <div class="faq-item open border-b border-[#e5e5e5] py-[20px]">
           <button class="faq-head flex items-start justify-between gap-[16px] w-full text-left">
-            <span class="font-medium fvs text-[24px] text-[#131c25] tracking-[-0.24px] leading-[33.6px]">É seguro operar pela Franq?</span>
+            <span class="font-medium fvs text-[18px] lg:text-[24px] text-[#131c25] tracking-[-0.24px] leading-[26px] lg:leading-[33.6px]">É seguro operar pela Franq?</span>
             <span class="size-[35px] rounded-full bg-[#687bea] flex items-center justify-center shrink-0">
               <svg class="faq-chevron size-[35px]" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7.71423 21.6394L16.4999 12.8537C16.5641 12.7853 16.6415 12.7309 16.7275 12.6936C16.8135 12.6564 16.9062 12.6372 16.9999 12.6372C17.0937 12.6372 17.1864 12.6564 17.2724 12.6936C17.3584 12.7309 17.4358 12.7853 17.4999 12.8537L26.2857 21.6394" stroke="white" stroke-width="1.42857" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </span>
           </button>
-          <div class="faq-answer pt-[16px] pr-[60px] font-normal fvs text-[18px] text-[#2e3944] leading-[25.2px] space-y-[16px]">
+          <div class="faq-answer pt-[16px] pr-0 lg:pr-[60px] font-normal fvs text-[18px] text-[#2e3944] leading-[25.2px] space-y-[16px]">
             <p>Sim, operar pela Franq é seguro. A Franq é uma fintech e marketplace financeiro que conecta você a produtos e serviços de diversas instituições parceiras em um ambiente digital projetado para ser seguro, transparente e simples. Todas as contratações são concluídas diretamente nos ambientes protegidos dos bancos e fintechs parceiros, que seguem as normas do Banco Central e do Open Finance no Brasil.</p>
             <p>A plataforma foi construída para colocar o cliente no centro da experiência, oferecendo acesso a diferentes opções em um só lugar, permitindo comparar propostas com clareza e contar com suporte profissional sempre que necessário. Além disso, a tecnologia da Franq garante controle, rastreabilidade e organização em todas as interações, para que cada etapa da sua jornada seja acompanhada com total tranquilidade.</p>
           </div>
@@ -280,48 +280,48 @@
         <!-- item -->
         <div class="faq-item border-b border-[#e5e5e5] py-[20px]">
           <button class="faq-head flex items-start justify-between gap-[16px] w-full text-left">
-            <span class="font-medium fvs text-[24px] text-[#131c25] tracking-[-0.24px] leading-[33.6px]">Qual o custo de usar a Franq e como o Personal Banker é remunerado?</span>
+            <span class="font-medium fvs text-[18px] lg:text-[24px] text-[#131c25] tracking-[-0.24px] leading-[26px] lg:leading-[33.6px]">Qual o custo de usar a Franq e como o Personal Banker é remunerado?</span>
             <span class="size-[35px] rounded-full bg-[#687bea] flex items-center justify-center shrink-0">
               <svg class="faq-chevron size-[35px]" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7.71423 21.6394L16.4999 12.8537C16.5641 12.7853 16.6415 12.7309 16.7275 12.6936C16.8135 12.6564 16.9062 12.6372 16.9999 12.6372C17.0937 12.6372 17.1864 12.6564 17.2724 12.6936C17.3584 12.7309 17.4358 12.7853 17.4999 12.8537L26.2857 21.6394" stroke="white" stroke-width="1.42857" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </span>
           </button>
-          <div class="faq-answer pt-[16px] pr-[60px] font-normal fvs text-[18px] text-[#2e3944] leading-[25.2px]">
+          <div class="faq-answer pt-[16px] pr-0 lg:pr-[60px] font-normal fvs text-[18px] text-[#2e3944] leading-[25.2px]">
             <p>Para você, cliente, a utilização da plataforma é gratuita. O Personal Banker é remunerado pelas instituições parceiras quando uma operação é concretizada, sem nenhum custo adicional repassado a você.</p>
           </div>
         </div>
         <!-- item -->
         <div class="faq-item border-b border-[#e5e5e5] py-[20px]">
           <button class="faq-head flex items-start justify-between gap-[16px] w-full text-left">
-            <span class="font-medium fvs text-[24px] text-[#131c25] tracking-[-0.24px] leading-[33.6px]">As taxas e prazos são iguais as oferecidas diretamente pelos bancos?</span>
+            <span class="font-medium fvs text-[18px] lg:text-[24px] text-[#131c25] tracking-[-0.24px] leading-[26px] lg:leading-[33.6px]">As taxas e prazos são iguais as oferecidas diretamente pelos bancos?</span>
             <span class="size-[35px] rounded-full bg-[#687bea] flex items-center justify-center shrink-0">
               <svg class="faq-chevron size-[35px]" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7.71423 21.6394L16.4999 12.8537C16.5641 12.7853 16.6415 12.7309 16.7275 12.6936C16.8135 12.6564 16.9062 12.6372 16.9999 12.6372C17.0937 12.6372 17.1864 12.6564 17.2724 12.6936C17.3584 12.7309 17.4358 12.7853 17.4999 12.8537L26.2857 21.6394" stroke="white" stroke-width="1.42857" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </span>
           </button>
-          <div class="faq-answer pt-[16px] pr-[60px] font-normal fvs text-[18px] text-[#2e3944] leading-[25.2px]">
+          <div class="faq-answer pt-[16px] pr-0 lg:pr-[60px] font-normal fvs text-[18px] text-[#2e3944] leading-[25.2px]">
             <p>As condições são oferecidas pelas instituições parceiras. Por concentrar a demanda de diversos clientes, conseguimos acesso a taxas e prazos frequentemente mais competitivos do que os praticados nas agências físicas tradicionais.</p>
           </div>
         </div>
         <!-- item -->
         <div class="faq-item border-b border-[#e5e5e5] py-[20px]">
           <button class="faq-head flex items-start justify-between gap-[16px] w-full text-left">
-            <span class="font-medium fvs text-[24px] text-[#131c25] tracking-[-0.24px] leading-[33.6px]">Quem pode se tornar um Personal Banker membro da Franq?</span>
+            <span class="font-medium fvs text-[18px] lg:text-[24px] text-[#131c25] tracking-[-0.24px] leading-[26px] lg:leading-[33.6px]">Quem pode se tornar um Personal Banker membro da Franq?</span>
             <span class="size-[35px] rounded-full bg-[#687bea] flex items-center justify-center shrink-0">
               <svg class="faq-chevron size-[35px]" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7.71423 21.6394L16.4999 12.8537C16.5641 12.7853 16.6415 12.7309 16.7275 12.6936C16.8135 12.6564 16.9062 12.6372 16.9999 12.6372C17.0937 12.6372 17.1864 12.6564 17.2724 12.6936C17.3584 12.7309 17.4358 12.7853 17.4999 12.8537L26.2857 21.6394" stroke="white" stroke-width="1.42857" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </span>
           </button>
-          <div class="faq-answer pt-[16px] pr-[60px] font-normal fvs text-[18px] text-[#2e3944] leading-[25.2px]">
+          <div class="faq-answer pt-[16px] pr-0 lg:pr-[60px] font-normal fvs text-[18px] text-[#2e3944] leading-[25.2px]">
             <p>Profissionais do mercado financeiro que desejam atuar de forma autônoma, com acesso a um portfólio completo de produtos e ao suporte tecnológico da Franq. O cadastro passa por uma análise de perfil e habilitação.</p>
           </div>
         </div>
         <!-- item -->
         <div class="faq-item border-b border-[#e5e5e5] py-[20px]">
           <button class="faq-head flex items-start justify-between gap-[16px] w-full text-left">
-            <span class="font-medium fvs text-[24px] text-[#131c25] tracking-[-0.24px] leading-[33.6px]">Preciso pagar alguma taxa adiantada?</span>
+            <span class="font-medium fvs text-[18px] lg:text-[24px] text-[#131c25] tracking-[-0.24px] leading-[26px] lg:leading-[33.6px]">Preciso pagar alguma taxa adiantada?</span>
             <span class="size-[35px] rounded-full bg-[#687bea] flex items-center justify-center shrink-0">
               <svg class="faq-chevron size-[35px]" viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7.71423 21.6394L16.4999 12.8537C16.5641 12.7853 16.6415 12.7309 16.7275 12.6936C16.8135 12.6564 16.9062 12.6372 16.9999 12.6372C17.0937 12.6372 17.1864 12.6564 17.2724 12.6936C17.3584 12.7309 17.4358 12.7853 17.4999 12.8537L26.2857 21.6394" stroke="white" stroke-width="1.42857" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </span>
           </button>
-          <div class="faq-answer pt-[16px] pr-[60px] font-normal fvs text-[18px] text-[#2e3944] leading-[25.2px]">
+          <div class="faq-answer pt-[16px] pr-0 lg:pr-[60px] font-normal fvs text-[18px] text-[#2e3944] leading-[25.2px]">
             <p>Não. Nem a Franq nem seus parceiros cobram qualquer valor adiantado pela prestação de serviços ou concessão de crédito. Sempre desconfie de atividades fraudulentas.</p>
           </div>
         </div>
@@ -336,10 +336,10 @@
 <section id="screen2" class="screen flex-col items-stretch w-full">
   <div data-part="topbar"></div>
 
-  <div class="bg-white w-full px-[64px] py-[64px]">
-    <div class="max-w-[1312px] mx-auto flex gap-[40px] items-start justify-between">
+  <div class="bg-white w-full px-[20px] py-[40px] lg:px-[64px] lg:py-[64px]">
+    <div class="max-w-[1312px] mx-auto flex flex-col lg:flex-row gap-[32px] lg:gap-[40px] items-normal lg:items-start justify-between">
       <!-- left: formulário -->
-      <div class="w-[455px] shrink-0">
+      <div class="w-full lg:w-[455px] shrink-0">
         <!-- progresso -->
         <div class="relative h-[4px] w-full rounded-full bg-[#e5e5e5] overflow-hidden">
           <div class="absolute left-0 top-0 h-full w-[96%] bg-[#687bea] rounded-full"></div>
@@ -419,10 +419,10 @@
         </button>
       </div>
 
-      <!-- right: ilustração + falar com PB (centralizado verticalmente) -->
-      <div class="shrink-0 w-[408px] flex flex-col items-stretch self-center">
-        <div class="overflow-hidden" style="height:350px">
-          <img class="block w-[408px]" src="assets/ill_form.png" alt="" />
+      <!-- right: ilustração + falar com PB (centralizado verticalmente) — oculto no mobile -->
+      <div class="shrink-0 w-full lg:w-[408px] hidden lg:flex flex-col items-stretch self-center">
+        <div class="overflow-hidden rounded-[12px]" style="height:350px">
+          <img class="block w-full lg:w-[408px]" src="assets/ill_form.png" alt="" />
         </div>
         <button class="btn-brand mt-[8px] w-full flex gap-[8px] items-center justify-center border border-[#687bea] h-[48px] rounded-[8px] bg-white">
           <svg class="size-[18px]" viewBox="0 0 24 24" fill="none" stroke="#687bea" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
@@ -433,7 +433,7 @@
   </div>
 
   <!-- barra inferior: Voltar / Fazer solicitação -->
-  <div class="bg-white w-full px-[64px] pb-[40px]">
+  <div class="bg-white w-full px-[20px] pb-[32px] lg:px-[64px] lg:pb-[40px]">
     <div class="max-w-[1312px] mx-auto flex items-center justify-between">
       <button onclick="goTo(1)" class="btn-brand bg-[#f2f4fe] flex items-center justify-center px-[24px] h-[50px] rounded-[8px]">
         <span class="font-medium fvs text-[16px] text-[#687bea]">Voltar</span>
@@ -451,9 +451,9 @@
 <section id="screen3" class="screen flex-col items-stretch w-full">
   <div data-part="topbar"></div>
 
-  <div class="bg-white w-full px-[40px] py-[64px] flex flex-col items-center">
+  <div class="bg-white w-full px-[20px] py-[48px] lg:px-[40px] lg:py-[64px] flex flex-col items-center">
     <img class="w-[210px] h-auto" src="assets/illus_pedido.svg" alt="" />
-    <h1 class="font-nib text-[#8695ed] text-[36px] leading-[1.2] text-center mt-[8px]">Pedido recebido!</h1>
+    <h1 class="font-nib text-[#8695ed] text-[28px] lg:text-[36px] leading-[1.2] text-center mt-[8px]">Pedido recebido!</h1>
     <p class="font-normal fvs text-[18px] text-[#131c25] leading-[26px] text-center max-w-[660px] mt-[16px]">Agora, você fica mais <span class="font-semibold">perto do próximo nível</span>, com as melhores taxas e os maiores parceiros do mercado.</p>
 
     <!-- etapas -->
@@ -488,7 +488,7 @@
     <p class="font-normal fvs text-[12px] text-[#8695ed] leading-[16px] mt-[20px] w-full max-w-[660px]">*Talvez seja necessário o envio de alguns documentos para aprovação do crédito.</p>
 
     <!-- botões -->
-    <div class="flex gap-[16px] mt-[36px] w-full max-w-[852px]">
+    <div class="flex flex-col sm:flex-row gap-[16px] mt-[36px] w-full max-w-[852px]">
       <button class="btn-brand flex-1 flex items-center justify-center gap-[8px] bg-[#ebedfc] h-[58px] rounded-[8px]">
         <svg class="size-[18px] shrink-0" viewBox="0 0 24 24" fill="#687bea"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.01c-.24.68-1.42 1.31-1.95 1.36-.5.05-1.12.24-3.65-.76-3.07-1.21-5.04-4.34-5.19-4.54-.15-.2-1.24-1.65-1.24-3.15 0-1.5.79-2.24 1.07-2.54.28-.3.61-.38.81-.38.2 0 .41 0 .58.01.19.01.44-.07.69.53.24.6.83 2.07.9 2.22.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.18-.32.4-.45.53-.15.15-.31.31-.13.61.18.3.79 1.31 1.7 2.12 1.17 1.04 2.16 1.36 2.46 1.51.3.15.48.13.66-.08.18-.2.76-.89.96-1.19.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.22.58.35.07.13.07.73-.17 1.41z"/></svg>
         <span class="font-medium fvs text-[16px] text-[#687bea]">Falar com meu Personal Banker</span>
@@ -506,15 +506,15 @@
 <script>
 /* ---------- Topbar e Footer compartilhados ---------- */
 const TOPBAR = `
-<div class="bg-[#131c25] flex items-center justify-between px-[64px] py-[24px] w-full relative" style="z-index:19999">
-  <div class="flex items-center gap-[64px] flex-1">
+<div class="bg-[#131c25] flex items-center justify-between px-[20px] lg:px-[64px] py-[24px] w-full relative" style="z-index:19999">
+  <div class="flex items-center gap-[24px] lg:gap-[64px] flex-1 min-w-0">
     <a onclick="goTo(1)" class="block h-[30px] w-[136.476px] shrink-0 cursor-pointer"><img class="block h-full w-auto" src="assets/franq-logo.svg" alt="Franq Logo" /></a>
-    <ul class="flex items-center gap-[32px] list-none m-0 p-0">
+    <ul class="hidden sm:flex items-center gap-[32px] list-none m-0 p-0">
       <li><a onclick="goTo(1)" class="cursor-pointer font-bold fvs text-[#687bea] text-[18px] leading-[1.4] tracking-[-0.18px] underline" style="text-underline-position:from-font">Para você</a></li>
     </ul>
   </div>
-  <div class="flex items-center gap-[40px]">
-    <div class="w-px h-[32px] bg-[#e5e5e5]"></div>
+  <div class="flex items-center gap-[20px] lg:gap-[40px] shrink-0">
+    <div class="hidden sm:block w-px h-[32px] bg-[#e5e5e5]"></div>
     <button class="flex items-center gap-[8px] bg-transparent border-0 cursor-pointer p-0">
       <span class="font-normal fvs text-white text-[16px] leading-[1.4] tracking-[-0.16px]">Entrar</span>
       <svg width="24" height="24" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -528,13 +528,13 @@ const TOPBAR = `
 
 const FOOTER = `
 <div class="flex flex-col items-start w-full">
-  <div class="bg-[#131c25] flex flex-col gap-[40px] items-center justify-center pt-[40px] px-[120px] w-full">
+  <div class="bg-[#131c25] flex flex-col gap-[40px] items-center justify-center pt-[40px] px-[24px] lg:px-[120px] w-full">
     <div class="h-[36px] relative w-[163.771px]"><img class="absolute inset-0 block max-w-none size-full" src="assets/franq-logo.svg" alt="Franq" /></div>
     <div class="h-px w-full bg-white/10"></div>
   </div>
-  <div class="bg-[#131c25] flex flex-col gap-[40px] items-start pt-[40px] px-[120px] w-full">
-    <div class="flex gap-[157px] items-start justify-center w-full">
-      <div class="flex flex-col gap-[12px] h-[140px] items-start justify-center text-white whitespace-nowrap">
+  <div class="bg-[#131c25] flex flex-col gap-[40px] items-start pt-[40px] px-[24px] lg:px-[120px] w-full">
+    <div class="flex flex-col md:flex-row gap-[32px] md:gap-[157px] items-start justify-center w-full">
+      <div class="flex flex-col gap-[12px] md:h-[140px] items-start justify-center text-white">
         <p class="font-bold fvs text-[24px] tracking-[-0.24px] leading-[33.6px]">Franq </p>
         <div class="flex flex-col font-normal fvs gap-[8px] items-start text-[18px] tracking-[-0.18px] leading-[25.2px]">
           <p>Sobre nós</p><p>Trabalhe na Franq</p><p>Termos de Uso e Política de Privacidade</p>
@@ -560,11 +560,11 @@ const FOOTER = `
     </div>
     <div class="h-px w-full bg-white/10"></div>
   </div>
-  <div class="bg-[#131c25] flex flex-col gap-[40px] items-center justify-center pt-[40px] px-[120px] w-full">
+  <div class="bg-[#131c25] flex flex-col gap-[40px] items-center justify-center pt-[40px] px-[24px] lg:px-[120px] w-full">
     <p class="font-normal fvs text-[16px] text-[#999] text-center tracking-[-0.16px] leading-[22.4px] w-full">A Franq Tecnologia S.A. (CNPJ 32.709.829/0001-54) é uma plataforma de tecnologia que integra instituições financeiras a bancários autônomos, e realiza a divulgação de produtos por meio de seus correspondentes bancários WIN Correspondente Bancário LTDA (CNPJ 40.673.528/0001-46) e K.ZA Correspondente Bancário LTDA (CNPJ 42.637.945/0001-69), nos termos da Resolução CMN nº 4.935/21, operando com indicação de clientes e apoio administrativo para instituições financeiras parceiras. As informações contidas nesta página foram redigidas pelo nosso time de curadoria a partir de dados públicos do parceiro. A Franq não se responsabiliza por eventuais alterações nas características ou features dos produtos, assim como taxas, critérios de renda ou processos de contratação. A Franq não é uma instituição bancária ou agente de distribuição de qualquer tipo de produto financeiro ou securitário, valor mobiliário ou semelhantes. A Franq é uma plataforma que fornece aos nossos parceiros e agentes autônomos de investimentos, as ferramentas para a divulgação desses produtos e serviços. O trabalho da Franq e dos Personal Bankers não deve ser interpretado como consultoria financeira. Tanto a Franq como seus parceiros não cobram nenhum valor adiantado pela prestação de serviços ou concessão de crédito. Sempre desconfie de atividades fraudulentas.</p>
     <div class="h-px w-full bg-white/10"></div>
   </div>
-  <div class="bg-[#131c25] flex flex-col items-center justify-center px-[120px] py-[40px] w-full">
+  <div class="bg-[#131c25] flex flex-col items-center justify-center px-[24px] lg:px-[120px] py-[40px] w-full">
     <p class="font-normal fvs text-[16px] text-[#999] text-center tracking-[-0.16px] leading-[22.4px] w-full">Copyright © 2026. Franq CNPJ 32.709.829/0001-54 – "Franq" e a marca Franq são trademarks da empresa. Todos os direitos reservados. Av. Madre Benvenuta, 1313, Sta. Mônica – Florianópolis, Santa Catarina – Brasil</p>
   </div>
 </div>`;
