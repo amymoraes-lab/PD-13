@@ -704,6 +704,8 @@ function bindMoeda(scope) {
 bindMoeda(document);
 
 /* ---------- Estimativa de conversão (cotação oficial PTAX · Banco Central do Brasil) ---------- */
+// Moedas com cotação nesta API PTAX (Olinda/BCB). As demais ficam "sob consulta".
+const PTAX_MOEDAS = new Set(['USD', 'EUR', 'GBP', 'CAD', 'AUD', 'CHF', 'JPY', 'DKK', 'NOK', 'SEK']);
 const ptaxCache = {};
 function ptaxUrl(cur) {
   const pad = n => String(n).padStart(2, '0');
@@ -773,6 +775,15 @@ function bindEstimativa(scope) {
       const inv = sol.dataset.dir === 'inv';
       est.classList.remove('hidden');
       elMoeda.textContent = inv ? 'reais (R$)' : cur;
+      // moedas sem cotação de referência (fora da PTAX): valor sob consulta
+      if (!PTAX_MOEDAS.has(cur)) {
+        ++reqId; // invalida requisições pendentes de uma moeda anterior
+        elValor.textContent = 'Sob consulta';
+        elFonte.innerHTML =
+          '<p class="fvs text-[13px] text-[#475569] leading-[18px]"><span class="font-semibold text-[#334155]">Cotação sob consulta</span><br>Esta moeda não possui cotação de referência automática. Nossa equipe informa a taxa aplicada no atendimento.</p>';
+        if (resumo) resumo.classList.add('hidden');
+        return;
+      }
       elValor.textContent = 'Calculando…';
       elFonte.innerHTML = '<p class="fvs text-[13px] text-[#475569] leading-[18px]">Buscando cotação no Banco Central…</p>';
       if (resumo) resumo.classList.add('hidden');
@@ -830,7 +841,7 @@ function bindEstimativa(scope) {
     valor.addEventListener('input', () => { clearTimeout(t); t = setTimeout(update, 400); });
     moedaInput.addEventListener('moedachange', () => {
       const cur = moedaInput.dataset.cur;
-      if (!cur) { sol.dataset.dir = 'fwd'; setSwapEnabled(false); }
+      if (!cur || !PTAX_MOEDAS.has(cur)) { sol.dataset.dir = 'fwd'; setSwapEnabled(false); }
       else setSwapEnabled(true);
       applyDir();
       update();
